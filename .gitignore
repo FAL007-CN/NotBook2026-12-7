@@ -1,0 +1,13 @@
+# WorkBuddy 项目数据（本地记忆，不入库）
+.workbuddy/
+
+# 临时与中间文件
+_clip*.txt
+_norm*.txt
+*.bak
+*.tmp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
